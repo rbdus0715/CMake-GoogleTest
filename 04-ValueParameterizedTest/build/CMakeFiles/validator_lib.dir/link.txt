@@ -1,0 +1,2 @@
+/usr/bin/ar qc libvalidator_lib.a CMakeFiles/validator_lib.dir/validator.cpp.o
+/usr/bin/ranlib libvalidator_lib.a

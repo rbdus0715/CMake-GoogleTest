@@ -1,0 +1,2 @@
+/usr/bin/ar qc libaccount_lib.a CMakeFiles/account_lib.dir/library_code.cpp.o
+/usr/bin/ranlib libaccount_lib.a

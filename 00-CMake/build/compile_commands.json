@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/Users/gyuyeonjo/Desktop/cmake_practice/build",
+  "command": "/usr/bin/clang++   -g -arch arm64 -o CMakeFiles/example.dir/main.cc.o -c /Users/gyuyeonjo/Desktop/cmake_practice/main.cc",
+  "file": "/Users/gyuyeonjo/Desktop/cmake_practice/main.cc",
+  "output": "CMakeFiles/example.dir/main.cc.o"
+}
+]

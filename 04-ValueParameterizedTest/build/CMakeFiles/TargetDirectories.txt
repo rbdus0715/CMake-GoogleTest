@@ -1,0 +1,4 @@
+/Users/gyuyeonjo/Desktop/cmake_practice/04-ValueParameterizedTest/build/CMakeFiles/validator_lib.dir
+/Users/gyuyeonjo/Desktop/cmake_practice/04-ValueParameterizedTest/build/CMakeFiles/test_runner.dir
+/Users/gyuyeonjo/Desktop/cmake_practice/04-ValueParameterizedTest/build/CMakeFiles/edit_cache.dir
+/Users/gyuyeonjo/Desktop/cmake_practice/04-ValueParameterizedTest/build/CMakeFiles/rebuild_cache.dir

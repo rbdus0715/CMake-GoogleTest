@@ -1,0 +1,2 @@
+/usr/bin/ar qc liblibrary_code.a CMakeFiles/library_code.dir/library_code.cpp.o
+/usr/bin/ranlib liblibrary_code.a

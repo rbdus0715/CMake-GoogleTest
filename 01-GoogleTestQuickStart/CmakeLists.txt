@@ -1,0 +1,16 @@
+# cmake 최소 버전
+cmake_minimum_required(VERSION 3.13)
+
+project(GoogleTestQuickStart)
+
+# cpp 버전 명시
+set(CMAKE_CXX_STANDARD 11)
+
+# 필요한 패키지
+find_package(GTest REQUIRED)
+# cmake로 빌드할 때 출력하는 메시지
+message("GTest_INCLUDE_DIRS = ${GTest_INCLUDE_DIRS}")
+
+add_executable(myExecutable main.cc)
+
+target_link_libraries(myExecutable ${GTEST_LIBRARIES})
